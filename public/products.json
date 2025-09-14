@@ -1,0 +1,604 @@
+{
+  "products": [
+    {
+      "id": 4,
+      "brand": "Apple",
+      "model": "AirPods Pro 2",
+      "oldPrice": 270.0,
+      "price": 249.0,
+      "discountPercent": 8,
+      "tag": "Premium",
+      "shortDesc": "ANC, Spatial Audio, MagSafe",
+      "description": "Apple AirPods Pro 2 deliver advanced noise cancellation, immersive spatial audio, and seamless iOS integration.",
+      "image": "/images/earbuds1.png",
+      "name": "earbud",
+      "colors": [
+        { "name": "White", "code": "#FFFFFF" },
+        { "name": "Black", "code": "#000000" }
+      ],
+      "category": [
+        {
+          "name": "earbud",
+          "categoryIcon": "/images/earbuds.png",
+          "categoryBg": "bg-[#CBCBCB]"
+        }
+      ],
+      "type": "top deals",
+      "rating": 4.9,
+      "ratingCount": 980,
+      "sale": true
+    },
+    {
+      "id": 1,
+      "brand": "Noise",
+      "model": "ColorFit Pro 6",
+      "oldPrice": 70.0,
+      "price": 55.0,
+      "discountPercent": 21,
+      "tag": "AI Companion",
+      "shortDesc": "1.96\" AMOLED Display, AI Create",
+      "description": "The Noise ColorFit Pro 6 smartwatch features a vibrant AMOLED display, AI-powered functions, and health tracking features for a perfect mix of style and smart living.",
+      "image": "/images/smartwatch1.png",
+      "name": "smartwatch",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "Silver", "code": "#C0C0C0" },
+        { "name": "Blue", "code": "#0000FF" },
+        { "name": "Rose Gold", "code": "#B76E79" }
+      ],
+      "category": [
+        {
+          "name": "smartwatch",
+          "categoryIcon": "/images/smartwatch.png",
+          "categoryBg": "bg-[#FF8356]"
+        }
+      ],
+      "type": "popular",
+      "rating": 4.5,
+      "ratingCount": 320,
+      "sale": true
+    },
+    {
+      "id": 3,
+      "brand": "Sony",
+      "model": "WH-1000XM5",
+      "oldPrice": 350.0,
+      "price": 299.0,
+      "discountPercent": 15,
+      "tag": "Noise Cancelling",
+      "shortDesc": "Over-Ear, ANC, 30H Battery",
+      "description": "Sony WH-1000XM5 delivers industry-leading noise cancellation, high-res audio, and long battery life.",
+      "image": "/images/headphone1.png",
+      "name": "headphone",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "Silver", "code": "#C0C0C0" },
+        { "name": "Blue", "code": "#0000FF" },
+        { "name": "Gold", "code": "#FFD700" }
+      ],
+      "category": [
+        {
+          "name": "headphone",
+          "categoryIcon": "/images/headphones.png",
+          "categoryBg": "bg-[#BCD1FF]"
+        }
+      ],
+      "type": "popular",
+      "rating": 4.8,
+      "ratingCount": 540,
+      "sale": true
+    },
+
+    {
+      "id": 2,
+      "brand": "Titan",
+      "model": "Titan Smart 2",
+      "oldPrice": 120.0,
+      "price": 95.0,
+      "discountPercent": 21,
+      "tag": "Health Focused",
+      "shortDesc": "AMOLED, 7-day Battery, SpO2",
+      "description": "Titan Smart 2 offers an AMOLED display, 7-day battery, multiple health monitoring features including SpO2, and a premium metallic design.",
+      "image": "/images/smartwatch2.png",
+      "name": "smartwatch",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "Grey", "code": "#808080" },
+        { "name": "Green", "code": "#008000" },
+        { "name": "Gold", "code": "#FFD700" }
+      ],
+      "category": [
+        {
+          "name": "smartwatch",
+          "categoryIcon": "/images/smartwatch.png",
+          "categoryBg": "bg-[#FF8356]"
+        }
+      ],
+      "type": "new arrival",
+      "rating": 4.2,
+      "ratingCount": 210,
+      "sale": false
+    },
+    {
+      "id": 5,
+      "brand": "Mi",
+      "model": "PowerBank 3i 20000mAh",
+      "oldPrice": 50.0,
+      "price": 39.0,
+      "discountPercent": 22,
+      "tag": "High Capacity",
+      "shortDesc": "20000mAh, Dual Output",
+      "description": "Mi PowerBank 3i provides huge 20000mAh battery capacity, dual USB output, and fast charging support.",
+      "image": "/images/powerbank1.png",
+      "name": "powerbank",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "Blue", "code": "#0000FF" },
+        { "name": "White", "code": "#FFFFFF" },
+        { "name": "Grey", "code": "#808080" }
+      ],
+      "category": [
+        {
+          "name": "powerbank",
+          "categoryIcon": "/images/powerbank.png",
+          "categoryBg": "bg-[#CBCBCB]"
+        }
+      ],
+      "type": "new arrival",
+      "rating": 4.3,
+      "ratingCount": 290,
+      "sale": true
+    },
+
+    {
+      "id": 6,
+      "brand": "Fastrack",
+      "model": "Reflex Play",
+      "oldPrice": 80.0,
+      "price": 60.0,
+      "discountPercent": 25,
+      "tag": "Trendy",
+      "shortDesc": "AMOLED, 100+ Watchfaces",
+      "description": "Fastrack Reflex Play brings trendy designs, vibrant AMOLED display, and fun customization features for the youth.",
+      "image": "/images/smartwatch3.png",
+      "name": "smartwatch",
+      "colors": [
+        { "name": "Red", "code": "#FF0000" },
+        { "name": "Blue", "code": "#0000FF" },
+        { "name": "Black", "code": "#000000" },
+        { "name": "White", "code": "#FFFFFF" }
+      ],
+      "category": [
+        {
+          "name": "smartwatch",
+          "categoryIcon": "/images/smartwatch.png",
+          "categoryBg": "bg-[#FF8356]"
+        }
+      ],
+      "type": "top deals",
+      "rating": 3.9,
+      "ratingCount": 110,
+      "sale": false
+    },
+    {
+      "id": 7,
+      "brand": "boAt",
+      "model": "Xtend Pro",
+      "oldPrice": 90.0,
+      "price": 65.0,
+      "discountPercent": 28,
+      "tag": "Fitness",
+      "shortDesc": "AMOLED, Alexa Built-in",
+      "description": "boAt Xtend Pro smartwatch comes with Alexa support, AMOLED display, and multiple fitness modes at an affordable price.",
+      "image": "/images/smartwatch4.png",
+      "name": "smartwatch",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "Olive", "code": "#808000" },
+        { "name": "Navy", "code": "#000080" },
+        { "name": "Grey", "code": "#808080" }
+      ],
+      "category": [
+        {
+          "name": "smartwatch",
+          "categoryIcon": "/images/smartwatch.png",
+          "categoryBg": "bg-[#FF8356]"
+        }
+      ],
+      "type": "popular",
+      "rating": 4.0,
+      "ratingCount": 140,
+      "sale": true
+    },
+    {
+      "id": 8,
+      "brand": "Anker",
+      "model": "PowerCore Metro 20000",
+      "oldPrice": 60.0,
+      "price": 49.0,
+      "discountPercent": 18,
+      "tag": "Heavy Duty",
+      "shortDesc": "20000mAh, PD 20W",
+      "description": "Anker PowerCore Metro 20000 offers Power Delivery charging, dual ports, and high capacity for travel.",
+      "image": "/images/powerbank2.png",
+      "name": "powerbank",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "Grey", "code": "#808080" },
+        { "name": "Blue", "code": "#0000FF" },
+        { "name": "White", "code": "#FFFFFF" }
+      ],
+      "category": [
+        {
+          "name": "powerbank",
+          "categoryIcon": "/images/powerbank.png",
+          "categoryBg": "bg-[#CBCBCB]"
+        }
+      ],
+      "type": "top deals",
+      "rating": 4.6,
+      "ratingCount": 230,
+      "sale": true
+    },
+    {
+      "id": 9,
+      "brand": "OnePlus",
+      "model": "OnePlus Nord Watch",
+      "oldPrice": 120.0,
+      "price": 99.0,
+      "discountPercent": 18,
+      "tag": "Budget King",
+      "shortDesc": "AMOLED, 10-day Battery",
+      "description": "The OnePlus Nord Watch combines premium design with fitness features at a budget-friendly price.",
+      "image": "/images/smartwatch5.png",
+      "name": "smartwatch",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "Deep Blue", "code": "#00008B" },
+        { "name": "Red", "code": "#FF0000" },
+        { "name": "Silver", "code": "#C0C0C0" }
+      ],
+      "category": [
+        {
+          "name": "smartwatch",
+          "categoryIcon": "/images/smartwatch.png",
+          "categoryBg": "bg-[#FF8356]"
+        }
+      ],
+      "type": "new arrival",
+      "rating": 4.1,
+      "ratingCount": 180,
+      "sale": false
+    },
+    {
+      "id": 10,
+      "brand": "Noise",
+      "model": "Tune Elite",
+      "oldPrice": 120.0,
+      "price": 89.0,
+      "discountPercent": 26,
+      "tag": "Trendy",
+      "shortDesc": "Over-Ear, 50H Battery",
+      "description": "Noise Tune Elite headphones combine trendy style, comfort, and deep bass with 50 hours of playback.",
+      "image": "/images/headphone2.png",
+      "name": "headphone",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "Red", "code": "#FF0000" },
+        { "name": "Blue", "code": "#0000FF" },
+        { "name": "White", "code": "#FFFFFF" }
+      ],
+      "category": [
+        {
+          "name": "headphone",
+          "categoryIcon": "/images/headphones.png",
+          "categoryBg": "bg-[#BCD1FF]"
+        }
+      ],
+      "type": "top deals",
+      "rating": 4.0,
+      "ratingCount": 120,
+      "sale": false
+    },
+    {
+      "id": 11,
+      "brand": "Samsung",
+      "model": "Galaxy Watch 6",
+      "oldPrice": 350.0,
+      "price": 299.0,
+      "discountPercent": 15,
+      "tag": "Android Best",
+      "shortDesc": "AMOLED, Sleep Tracking, LTE",
+      "description": "Samsung Galaxy Watch 6 provides seamless Android integration, advanced health monitoring, and a stylish design.",
+      "image": "/images/smartwatch6.png",
+      "name": "smartwatch",
+      "colors": [
+        { "name": "Graphite", "code": "#383838" },
+        { "name": "Silver", "code": "#C0C0C0" },
+        { "name": "Pink Gold", "code": "#E6B7C8" },
+        { "name": "Blue", "code": "#0000FF" }
+      ],
+      "category": [
+        {
+          "name": "smartwatch",
+          "categoryIcon": "/images/smartwatch.png",
+          "categoryBg": "bg-[#FF8356]"
+        }
+      ],
+      "type": "popular",
+      "rating": 4.6,
+      "ratingCount": 420,
+      "sale": true
+    },
+    {
+      "id": 12,
+      "brand": "Garmin",
+      "model": "Venu 2",
+      "oldPrice": 400.0,
+      "price": 349.0,
+      "discountPercent": 13,
+      "tag": "Athlete Choice",
+      "shortDesc": "AMOLED, GPS, Advanced Metrics",
+      "description": "Garmin Venu 2 offers advanced health tracking, AMOLED display, built-in GPS, and strong durability for athletes.",
+      "image": "/images/smartwatch7.png",
+      "name": "smartwatch",
+      "colors": [
+        { "name": "Graphite", "code": "#383838" },
+        { "name": "Silver", "code": "#C0C0C0" },
+        { "name": "Beige", "code": "#F5F5DC" },
+        { "name": "Black", "code": "#000000" }
+      ],
+      "category": [
+        {
+          "name": "smartwatch",
+          "categoryIcon": "/images/smartwatch.png",
+          "categoryBg": "bg-[#FF8356]"
+        }
+      ],
+      "type": "new arrival",
+      "rating": 4.7,
+      "ratingCount": 280,
+      "sale": true
+    },
+    {
+      "id": 13,
+      "brand": "JBL",
+      "model": "Tune 750BTNC",
+      "oldPrice": 100.0,
+      "price": 79.0,
+      "discountPercent": 21,
+      "tag": "Noise Cancelling",
+      "shortDesc": "Over-Ear, ANC, 15H Battery",
+      "description": "JBL Tune 750BTNC headphones provide rich sound, active noise cancellation, and wireless comfort for daily use.",
+      "image": "/images/headphone3.png",
+      "name": "headphone",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "Blue", "code": "#0000FF" },
+        { "name": "Red", "code": "#FF0000" },
+        { "name": "White", "code": "#FFFFFF" }
+      ],
+      "category": [
+        {
+          "name": "headphone",
+          "categoryIcon": "/images/headphones.png",
+          "categoryBg": "bg-[#BCD1FF]"
+        }
+      ],
+      "type": "top deals",
+      "rating": 4.1,
+      "ratingCount": 190,
+      "sale": false
+    },
+    {
+      "id": 14,
+      "brand": "Realme",
+      "model": "PowerBank 2",
+      "oldPrice": 35.0,
+      "price": 25.0,
+      "discountPercent": 29,
+      "tag": "Fast Charging",
+      "shortDesc": "10000mAh, 18W QC 3.0",
+      "description": "Realme PowerBank 2 offers fast charging, lightweight design, and safety protection for daily use.",
+      "image": "/images/powerbank3.png",
+      "name": "powerbank",
+      "colors": [
+        { "name": "Yellow", "code": "#FFD700" },
+        { "name": "Black", "code": "#000000" },
+        { "name": "White", "code": "#FFFFFF" },
+        { "name": "Grey", "code": "#808080" }
+      ],
+      "category": [
+        {
+          "name": "powerbank",
+          "categoryIcon": "/images/powerbank.png",
+          "categoryBg": "bg-[#CBCBCB]"
+        }
+      ],
+      "type": "new arrival",
+      "rating": 4.2,
+      "ratingCount": 160,
+      "sale": false
+    },
+    {
+      "id": 15,
+      "brand": "OnePlus",
+      "model": "Buds Pro 2",
+      "oldPrice": 150.0,
+      "price": 129.0,
+      "discountPercent": 14,
+      "tag": "Premium Sound",
+      "shortDesc": "ANC, Hi-Res Audio, Water Resistant",
+      "description": "OnePlus Buds Pro 2 offers excellent sound quality, active noise cancellation, and ergonomic design for long listening.",
+      "image": "/images/earbuds2.png",
+      "name": "earbud",
+      "colors": [
+        { "name": "White", "code": "#FFFFFF" },
+        { "name": "Grey", "code": "#808080" },
+        { "name": "Black", "code": "#000000" },
+        { "name": "Blue", "code": "#0000FF" }
+      ],
+      "category": [
+        {
+          "name": "earbud",
+          "categoryIcon": "/images/earbuds.png",
+          "categoryBg": "bg-[#CBCBCB]"
+        }
+      ],
+      "type": "popular",
+      "rating": 4.5,
+      "ratingCount": 340,
+      "sale": true
+    },
+    {
+      "id": 16,
+      "brand": "Mi",
+      "model": "PowerBank 4",
+      "oldPrice": 40.0,
+      "price": 32.0,
+      "discountPercent": 20,
+      "tag": "Compact",
+      "shortDesc": "10000mAh, Fast Charging",
+      "description": "Mi PowerBank 4 is a compact and lightweight powerbank that supports fast charging for your devices on the go.",
+      "image": "/images/powerbank4.png",
+      "name": "powerbank",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "White", "code": "#FFFFFF" },
+        { "name": "Blue", "code": "#0000FF" },
+        { "name": "Grey", "code": "#808080" }
+      ],
+      "category": [
+        {
+          "name": "powerbank",
+          "categoryIcon": "/images/powerbank.png",
+          "categoryBg": "bg-[#CBCBCB]"
+        }
+      ],
+      "type": "top deals",
+      "rating": 4.3,
+      "ratingCount": 200,
+      "sale": true
+    },
+    {
+      "id": 17,
+      "brand": "boAt",
+      "model": "Airdopes 141",
+      "oldPrice": 60.0,
+      "price": 49.0,
+      "discountPercent": 18,
+      "tag": "True Wireless",
+      "shortDesc": "TWS, 13H Playback",
+      "description": "boAt Airdopes 141 offers true wireless experience with 13 hours of playback and fast charging support.",
+      "image": "/images/earbuds3.png",
+      "name": "earbud",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "White", "code": "#FFFFFF" },
+        { "name": "Blue", "code": "#0000FF" },
+        { "name": "Red", "code": "#FF0000" }
+      ],
+      "category": [
+        {
+          "name": "earbud",
+          "categoryIcon": "/images/earbuds.png",
+          "categoryBg": "bg-[#CBCBCB]"
+        }
+      ],
+      "type": "new arrival",
+      "rating": 4.2,
+      "ratingCount": 150,
+      "sale": false
+    },
+    {
+      "id": 18,
+      "brand": "Apple",
+      "model": "Apple Watch Series 9",
+      "oldPrice": 450.0,
+      "price": 399.0,
+      "discountPercent": 11,
+      "tag": "Premium",
+      "shortDesc": "Always-On Retina, ECG, GPS",
+      "description": "Apple Watch Series 9 offers cutting-edge health tracking, seamless integration with iPhone, and premium build quality.",
+      "image": "/images/smartwatch8.png",
+      "name": "smartwatch",
+      "colors": [
+        { "name": "Midnight", "code": "#191970" },
+        { "name": "Starlight", "code": "#E3DAC9" },
+        { "name": "Red", "code": "#FF0000" },
+        { "name": "Silver", "code": "#C0C0C0" }
+      ],
+      "category": [
+        {
+          "name": "smartwatch",
+          "categoryIcon": "/images/smartwatch.png",
+          "categoryBg": "bg-[#FF8356]"
+        }
+      ],
+      "type": "popular",
+      "rating": 4.8,
+      "ratingCount": 540,
+      "sale": true
+    },
+    {
+      "id": 19,
+      "brand": "Samsung",
+      "model": "Galaxy Buds Live",
+      "oldPrice": 180.0,
+      "price": 149.0,
+      "discountPercent": 17,
+      "tag": "Comfort Fit",
+      "shortDesc": "ANC, 6H Battery, Wireless Charging",
+      "description": "Samsung Galaxy Buds Live provide ergonomic design, active noise cancellation, and wireless charging convenience.",
+      "image": "/images/earbuds4.png",
+      "name": "earbud",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "White", "code": "#FFFFFF" },
+        { "name": "Bronze", "code": "#CD7F32" },
+        { "name": "Mint", "code": "#98FF98" }
+      ],
+      "category": [
+        {
+          "name": "earbud",
+          "categoryIcon": "/images/earbuds.png",
+          "categoryBg": "bg-[#CBCBCB]"
+        }
+      ],
+      "type": "top deals",
+      "rating": 4.5,
+      "ratingCount": 380,
+      "sale": true
+    },
+    {
+      "id": 20,
+      "brand": "Anker",
+      "model": "PowerCore 10000 PD",
+      "oldPrice": 40.0,
+      "price": 32.0,
+      "discountPercent": 20,
+      "tag": "Compact PD",
+      "shortDesc": "10000mAh, PD 18W",
+      "description": "Anker PowerCore 10000 PD offers compact design with Power Delivery fast charging, ideal for on-the-go use.",
+      "image": "/images/powerbank5.png",
+      "name": "powerbank",
+      "colors": [
+        { "name": "Black", "code": "#000000" },
+        { "name": "White", "code": "#FFFFFF" },
+        { "name": "Grey", "code": "#808080" },
+        { "name": "Blue", "code": "#0000FF" }
+      ],
+      "category": [
+        {
+          "name": "powerbank",
+          "categoryIcon": "/images/powerbank.png",
+          "categoryBg": "bg-[#CBCBCB]"
+        }
+      ],
+      "type": "top deals",
+      "rating": 4.4,
+      "ratingCount": 210,
+      "sale": true
+    }
+  ]
+}

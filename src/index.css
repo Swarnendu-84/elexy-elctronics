@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: normal;
+  font-size: 1rem;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Archivo", sans-serif;
+}
+.hide-signin {
+  position: absolute;
+  top: -19px;
+  opacity: 0;
+}
+.hide-signin:hover {
+  cursor: pointer;
+}
+.swiper-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet,
+.swiper-pagination-horizontal.swiper-pagination-bullets
+  .swiper-pagination-bullet {
+  opacity: 1 !important;
+  background: #4a4132;
+}
+.hero-bg {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.hero-bg h4 {
+  font-size: 1.5rem;
+  margin-bottom: 0;
+}
+.hero-bg h3 {
+  font-size: 3rem;
+  margin-bottom: 0;
+}
+.hero-bg h2 {
+  font-size: 4rem;
+  margin-bottom: 0;
+}
+
+.swiper-pagination-bullet {
+  width: 12px !important;
+  height: 12px !important;
+}
+.swiper-pagination-bullet-active {
+  background: #e65151 !important;
+}
+.testtimonial-sec .swiper-horizontal {
+  max-width: 585px;
+  margin-right: 30px;
+}
+@media all and (max-width: 767px) {
+  .hero-bg h4 {
+    font-size: 1rem;
+    margin-bottom: 5px;
+  }
+  .hero-bg h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+  }
+  .testtimonial-sec .swiper-horizontal {
+    max-width: 100%;
+    margin-right: 0;
+  }
+  .hero-bg h2 {
+    font-size: 1.6rem;
+    margin-bottom: 0;
+  }
+  .hero-bg {
+    padding: 13px 0;
+  }
+  .hero-bg p {
+    margin-bottom: 10px;
+    min-height: 50px;
+  }
+  button {
+    font-size: 13px;
+  }
+  .button {
+    width: 50%;
+  }
+}
+.swiper-pagination {
+  margin-bottom: -14px !important;
+}
